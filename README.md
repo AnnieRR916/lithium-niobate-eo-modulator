@@ -36,7 +36,14 @@ Applying **Neumann's Principle** ($`r'_{abc} = \sum R_{ai}R_{bj}R_{ck}r_{ijk} = 
 2. **3-fold rotation $C_3$ ($120^\circ$ around $Z$):** Eliminates $`r_{32}, r_{43}`$ and locks $`r_{13} = r_{23}`$, $`r_{51} = r_{42}`$, and $`r_{12} = r_{61} = -r_{22}`$.
 
 Out of $18$ contracted Voigt entries, only **$4$ independent coefficients** survive ($`r_{13} \approx 8.6`$, $`r_{22} \approx 3.4`$, $`r_{33} \approx 30.8`$, $`r_{51} \approx 28.0\text{ pm/V}`$), yielding the perturbed $3 \times 3$ impermeability matrix:
-$$\boldsymbol{\eta}(\mathbf{E}) = \begin{pmatrix} \frac{1}{n_o^2} - r_{22}E_y + r_{13}E_z & -r_{22}E_x & r_{51}E_x \\ -r_{22}E_x & \frac{1}{n_o^2} + r_{22}E_y + r_{13}E_z & r_{51}E_y \\ r_{51}E_x & r_{51}E_y & \frac{1}{n_e^2} + r_{33}E_z \end{pmatrix}$$
+
+$$
+\boldsymbol{\eta}(\mathbf{E}) = \begin{pmatrix}
+\frac{1}{n_o^2} - r_{22}E_y + r_{13}E_z & -r_{22}E_x & r_{51}E_x \\\\
+-r_{22}E_x & \frac{1}{n_o^2} + r_{22}E_y + r_{13}E_z & r_{51}E_y \\\\
+r_{51}E_x & r_{51}E_y & \frac{1}{n_e^2} + r_{33}E_z
+\end{pmatrix}
+$$
 
 - **Transverse $Z$-Field ($`\mathbf{E} = (0,0,E_z)`$):** Off-diagonal elements vanish; the ellipsoid stretches along $X, Y, Z$ without rotating and exploits the largest coefficient $`r_{33}`$.
 - **Transverse $X$- or $Y$-Field ($`E_x, E_y \neq 0`$):** Off-diagonal $`r_{51}`$ and $`r_{22}`$ terms appear, **rotating the 3D principal axes** of the crystal.
