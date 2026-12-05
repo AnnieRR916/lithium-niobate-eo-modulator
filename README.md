@@ -12,7 +12,7 @@ An interactive 3D photonics and crystal-optics simulation workbench modeling the
 ## 1. Physical Foundation & Mathematical Derivation
 
 ### 1.1 Microscopic Origin of Uniaxial Birefringence ($n_o$ vs. $n_e$)
-When an optical wave propagates through a dielectric crystal, its oscillating electric field $\mathbf{E}_{\text{opt}}$ displaces valence electron clouds, inducing an electric polarization $\mathbf{P} = \varepsilon_0 \boldsymbol{\chi}\mathbf{E}_{\text{opt}}$ that re-radiates and slows the wave's phase velocity to $v_p = c/n$.
+When an optical wave propagates through a dielectric crystal, its oscillating electric field $\mathbf{E}_{\text{opt}}$ displaces valence electron clouds, inducing an electric polarization $\mathbf{P} = \varepsilon_0 \boldsymbol{\chi}$\mathbf{E}_{\text{opt}}$$ that re-radiates and slows the wave's phase velocity to $v_p = c/n$.
 
 * In **$\text{LiNbO}_3$** (trigonal crystal system, point group $3m$), a 3-fold rotational symmetry axis ($C_3$) runs along the crystallographic **$c$-axis (defined as $Z$)**. Because a symmetric second-rank tensor cannot distinguish axes separated by $120^\circ$ in the basal plane, $X$ and $Y$ are optically degenerate ($\varepsilon_{xx} = \varepsilon_{yy} = n_o^2$).
 * Along the $Z$-axis, $\text{Li}^+$ and $\text{Nb}^{5+}$ cations sit displaced inside the oxygen octahedra, creating a permanent spontaneous ferroelectric polarization $P_s \parallel \hat{\mathbf{z}}$. This stiffens the electronic restoring force along $Z$ relative to the $XY$-plane ($k_z > k_x = k_y$), lowering the susceptibility ($\chi_{zz} < \chi_{xx}$) and making light travel faster when polarized along $Z$:
